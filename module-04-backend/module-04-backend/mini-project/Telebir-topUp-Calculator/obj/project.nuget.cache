@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "RWSsCBB51dA=",
+  "success": true,
+  "projectFilePath": "D:\\IBT-Abel\\Abel-Alemayehu-SQ7\\module-04-backend\\mini-project\\Telebir-topUp-Calculator\\Telebir-topUp-Calculator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\abela\\.nuget\\packages\\spectre.console\\0.57.2\\spectre.console.0.57.2.nupkg.sha512",
+    "C:\\Users\\abela\\.nuget\\packages\\spectre.console.ansi\\0.57.2\\spectre.console.ansi.0.57.2.nupkg.sha512"
+  ],
+  "logs": []
+}
